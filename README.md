@@ -24,8 +24,7 @@ Currently studying **Computer Science @ University of Houston** — Go Coogs! �
 ### 🧠 Fun Stuff
 
 - Ex-architect, coffee shop barista, side hustle machine ☕  
-- I speak Turkish 🇹🇷, English 🇺🇸, a bit of Spanish 🇪🇸 and German 🇩🇪  
-- I coach tennis 🎾
+- I coach tennis
 - I build brands. I build apps.
 
 ---

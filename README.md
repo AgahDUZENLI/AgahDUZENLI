@@ -21,14 +21,6 @@ Currently studying **Computer Science @ University of Houston** — Go Coogs! �
 
 ---
 
-### 🧠 Fun Stuff
-
-- Ex-architect, coffee shop barista, side hustle machine ☕  
-- I coach tennis
-- I build brands. I build apps.
-
----
-
 ### 🌐 Let’s Connect
 
 - 💼 [LinkedIn](https://linkedin.com/in/agahduzenli)
